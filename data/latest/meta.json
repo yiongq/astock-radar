@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-17",
-  "fetched_at": "2026-12-17T03:31:57.187636+08:00",
+  "fetched_at": "2026-12-17T23:54:52.061127+08:00",
   "tables": {
     "spot": 5581,
     "yjyg": {
@@ -12,13 +12,13 @@
       "period": "20260930"
     },
     "yjbb_latest": {
-      "rows": 5859,
+      "rows": 5864,
       "period": "20260930"
     },
     "yjbb_base": {
       "rows": 11398,
       "period": "20260630"
     },
-    "klines": 172
+    "klines": 170
   }
 }
